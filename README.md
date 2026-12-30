@@ -6,7 +6,7 @@ I mostly build what's under the hood: saving and data, economies, multiplayer, s
 
 ## Newest game: Fling Forts
 
-<a href="https://www.roblox.com/games/116402895880653/Fling-Forts"><img src="https://doodlewoodgames.com/img/games/fling-forts.jpg" width="100%" alt="Fling Forts, a new Roblox PvP game where you are the cannonball"></a>
+<a href="https://www.roblox.com/games/116402895880653/Fling-Forts"><img src="https://doodlewoodgames.com/img/games/fling-forts-2.jpg" width="100%" alt="Fling Forts, a new Roblox PvP game where you are the cannonball"></a>
 
 Stack a tower, jump in the slingshot and fling yourself at the other team. A Roblox PvP game in 1v1 and 2v2, with four arenas, magic spells and a block by block castle builder.
 
